@@ -1,0 +1,13 @@
+header {
+  background: transparent;
+  color: var(--text);
+}
+.avatar {
+  font-size: 64px;
+  width: 112px;
+  height: 112px;
+  line-height: 112px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--accent-alt);
+}
