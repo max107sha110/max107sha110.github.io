@@ -11,3 +11,6 @@ header {
   border-radius: 50%;
   background: var(--accent-alt);
 }
+.theme-toggle-container {
+  justify-content: flex-end;
+}

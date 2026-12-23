@@ -80,13 +80,14 @@ button { cursor: pointer; font: inherit; }
 .switch-theme-button {
   min-height: 38px;
   padding: 0 13px;
-  color: var(--text-inverse);
+  color: #ffffff;
   background: var(--accent-alt);
   border: 0;
   font-size: 12px;
 }
 
 .theme-toggle-container {
+  display: flex;
   margin-left: 16px;
   margin-right: auto;
 }
@@ -97,15 +98,6 @@ button { cursor: pointer; font: inherit; }
 
 main { padding-block: 48px; }
 
-.avatar {
-  font-size: 64px;
-  width: 112px;
-  height: 112px;
-  line-height: 112px;
-  margin: 0 auto 16px;
-  border-radius: 50%;
-  background: var(--accent-alt);
-}
 
 .tagline {
   color: var(--muted);
